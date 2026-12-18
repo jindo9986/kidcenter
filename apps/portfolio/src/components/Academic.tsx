@@ -3,8 +3,22 @@ import type {
   Honor,
   L,
   SubjectResult,
+  YearRecord,
 } from "@/lib/schemas";
 import { Localized } from "./Localized";
+
+/** Year GPA: the stated one, else the mean of the numeric subject scores
+ *  (qualitative T/Đ subjects carry no number, so they are left out). */
+export function yearGpa(year: YearRecord): string | null {
+  if (year.gpa) return year.gpa;
+  const scores = year.subjects
+    .map((s) => Number(s.score))
+    .filter((n) => Number.isFinite(n));
+  if (scores.length === 0) return null;
+  const mean = scores.reduce((a, b) => a + b, 0) / scores.length;
+  // One decimal, but keep whole numbers clean ("10", not "10.0").
+  return mean.toFixed(1).replace(/\.0$/, "");
+}
 
 /** Drop the repetitive "(Cambridge)" suffix for compact table labels. */
 function shortSubject(l: L): L {
@@ -152,6 +166,27 @@ export function Academic({ data }: { data: AcademicType }) {
                 ))}
               </tr>
             ))}
+            {/* Year GPA — the summary row, emphasised above the detail rows */}
+            <tr className="border-y-2 border-brand/20 bg-brand/5">
+              <th
+                scope="row"
+                className="py-2.5 pr-3 text-left font-display font-bold text-ink"
+              >
+                <span data-lang="vi">Điểm TB</span>
+                <span data-lang="en">GPA</span>
+              </th>
+              {years.map((y, i) => {
+                const gpa = yearGpa(y);
+                return (
+                  <td
+                    key={i}
+                    className="px-2 py-2.5 text-center font-display text-base font-extrabold tabular-nums text-brand"
+                  >
+                    {gpa ?? <span className="text-ink/25">—</span>}
+                  </td>
+                );
+              })}
+            </tr>
             <tr>
               <th
                 scope="row"
@@ -174,8 +209,14 @@ export function Academic({ data }: { data: AcademicType }) {
         </table>
       </div>
       <p className="mt-2 text-xs text-ink/40">
-        <span data-lang="vi">Thang điểm /10 · — là môn không học năm đó</span>
-        <span data-lang="en">Scored out of 10 · — = not taken that year</span>
+        <span data-lang="vi">
+          Thang điểm /10 · Điểm TB là trung bình các môn trong năm · — là môn
+          không học năm đó
+        </span>
+        <span data-lang="en">
+          Scored out of 10 · GPA is the mean of that year&rsquo;s subjects · — =
+          not taken that year
+        </span>
       </p>
     </div>
   );

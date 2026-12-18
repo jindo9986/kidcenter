@@ -10,6 +10,28 @@ window. Reverse-chronological.
 
 ---
 
+## [0.13.4] — 2026-12-18 — A GPA row in the four-year record — v0.13.4
+
+The academic table listed every subject mark but made the reader add them up. Each year
+now carries its own average, so the trend across Grades 1–4 reads at a glance.
+
+### Added
+- `Academic` → a GPA row (VI "Điểm TB" / EN "GPA") directly above the Civility row, emphasised with an indigo tint band, display font and tabular numerals. Renders 9.8 · 9.2 · 9.6 · 9.9 for Grades 1–4.
+- `yearGpa()` — the mean of that year's numeric subject scores, to one decimal, trailing `.0` trimmed. Qualitative T/Đ subjects carry no number and are excluded; a year with no numeric mark shows "—".
+- `yearRecordSchema.gpa` (optional) — when a report card states an official GPA, that string wins over the computed mean.
+- `tests/components/Academic.test.tsx` — 6 tests covering the mean, whole-number trimming, T/Đ exclusion, the stated-GPA override, the empty case, and the rendered row.
+
+### Changed
+- The table footnote now says what the GPA is (the mean of that year's subjects), in both languages — the number is derived, so the page says so.
+
+### Notes
+- Gold stays reserved for medals and achievement per `DESIGN.md`; the summary row uses brand indigo.
+- Pre-existing and untouched: `tests/lib/content.test.ts` fails on a stale fixture (`projects/demo/project.json` vs the committed `meta.json`) and trips two `tsc` errors on `Project.bodyHtml`.
+
+**Commit**: _pending_
+
+---
+
 ## [0.13.3] — 2026-10-16 — English marks labelled ESL — v0.13.3
 
 The four-year record showed "Tiếng Anh / English" scoring 10 · 9 · 9 · 10. Read cold

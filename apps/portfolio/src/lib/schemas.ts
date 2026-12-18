@@ -69,6 +69,9 @@ export type Honor = z.infer<typeof honorSchema>;
 export const yearRecordSchema = z.object({
   grade: L,
   year: z.string().optional(),
+  /** Official year GPA when the report card states one; otherwise the table
+   *  averages the numeric subject scores. */
+  gpa: z.string().optional(),
   civility: z.string().optional(),
   subjects: z.array(subjectResultSchema),
   honors: z.array(honorSchema).default([]),
