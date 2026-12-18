@@ -336,7 +336,7 @@
       { "subject": { "vi": "Tiếng Anh (ESL)", "en": "English (ESL)" }, "score": "10" },
       { "subject": { "vi": "Tiếng Việt", "en": "Vietnamese" }, "score": "10" },
       { "subject": { "vi": "Lịch sử & Địa lý", "en": "History & Geography" }, "score": "10" },
-      { "subject": { "vi": "Tin học", "en": "ICT" }, "score": "9.3" }
+      { "subject": { "vi": "Tin học", "en": "ICT" }, "score": "9" }
     ],
     "strengths": [
       { "name": { "vi": "Khoa học", "en": "Science" }, "stars": 5 },

@@ -10,6 +10,23 @@ window. Reverse-chronological.
 
 ---
 
+## [0.13.5] — 2026-12-18 — Grade 4 Computing rounded to the Vietnamese scale — v0.13.5
+
+Vietnamese primary report cards state subject marks as whole numbers on a /10 scale.
+Computing was the one mark carrying a decimal.
+
+### Changed
+- `academic.json` → Grade 4 Computing (Cambridge) **9.3 → 9**.
+- `story.json` → the same mark in the Grade 4 subject list on `/assessment`, kept in step.
+
+### Notes
+- The Grade 4 GPA follows from the data and is now **9.8** (was 9.9): 59/6 instead of 59.3/6. Grades 1–3 are unchanged, so the row reads 9.8 · 9.2 · 9.6 · 9.8.
+- The score chip stays gold — the rule keys on "is it a 10", and 9 was already below it.
+
+**Commit**: _pending_
+
+---
+
 ## [0.13.4] — 2026-12-18 — A GPA row in the four-year record — v0.13.4
 
 The academic table listed every subject mark but made the reader add them up. Each year
