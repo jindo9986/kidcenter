@@ -1,7 +1,9 @@
 [
+  { "type": "image", "src": "/media/sport-badminton-g5-podium.jpg", "caption": { "vi": "Giải Nhì — Giải Cầu lông Vinschool The Harmony, năm học 2026-2027 (khối 5)", "en": "2nd place — Vinschool The Harmony Badminton Tournament, 2026-2027 (Grade 5)" } },
+  { "type": "image", "src": "/media/sport-badminton-g5-medal.jpg", "caption": { "vi": "Nhận huy chương Bạc — Giải Cầu lông Vinschool The Harmony 2026-2027", "en": "Receiving the silver medal — Vinschool The Harmony Badminton Tournament 2026-2027" } },
   { "type": "image", "src": "/media/sport-edurun-finish.jpg", "caption": { "vi": "Về đích — Edurun 2026 “Paving the Way”", "en": "Breaking the tape — Edurun 2026 “Paving the Way”" } },
   { "type": "image", "src": "/media/sport-edurun-podium.jpg", "caption": { "vi": "Giải Nhất Edurun 2026 — đơn nam khối 4", "en": "1st place, Edurun 2026 — Boys’ Singles, Grade 4" } },
   { "type": "image", "src": "/media/sport-edurun-team-podium.jpg", "caption": { "vi": "Bục trao giải Edurun 2026 (BIB 666483)", "en": "Edurun 2026 podium (bib 666483)" } },
-  { "type": "image", "src": "/media/sport-badminton-podium.jpg", "caption": { "vi": "Giải Nhì — Vô địch Cầu lông Vinschool The Harmony, năm học 2025-2026", "en": "2nd place — Vinschool The Harmony Badminton Championship, 2025-2026" } },
+  { "type": "image", "src": "/media/sport-badminton-g4-podium.jpg", "caption": { "vi": "Giải Nhì — Vô địch Cầu lông Vinschool The Harmony, năm học 2025-2026 (khối 4)", "en": "2nd place — Vinschool The Harmony Badminton Championship, 2025-2026 (Grade 4)" } },
   { "type": "image", "src": "/media/sport-swim-bronze.jpg", "caption": { "vi": "Huy chương Đồng bơi ếch cấp trường — lớp 2 (2023-2024)", "en": "Bronze medal, school breaststroke — Grade 2 (2023-2024)" } }
 ]

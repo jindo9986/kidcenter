@@ -10,6 +10,29 @@ window. Reverse-chronological.
 
 ---
 
+## [0.13.6] — 2026-12-25 — Two new awards: TIMO national bronze and a Grade 5 badminton silver — v0.13.6
+
+Hữu won two more awards this school year. Adding the second badminton silver forced the
+first one to say which year it was — a name that was unambiguous while it stood alone.
+
+### Added
+- `achievements.json` → **Bronze Medal — TIMO International Math Olympiad (National round), 2026** under `national`. TIMO (Thailand International Mathematical Olympiad) is new to the record; it sorts in with the PIMSO/CISO bronzes, so the National card now shows 11.
+- `achievements.json` → **2nd Place — Vinschool The Harmony Badminton Tournament, Boys' Singles Grade 5 (2026-2027)** under `local`. His second badminton silver at the same school, one year after the Grade 4 one — a separate result, not a correction of it.
+- `public/media/sport-badminton-g5-podium.jpg` + `sport-badminton-g5-medal.jpg` — the Grade 5 podium and the medal presentation, resized to the 1100px-long-edge house size. Both lead the `#sport` photo wall as the most recent result.
+
+### Changed
+- `achievements.json` → the Grade 4 badminton silver reads "Giải Nhì — Vô địch Cầu lông Vinschool The Harmony (đơn nam khối 4)". It read "Giải Nhì Cầu lông — đơn nam khối 4", which never said which competition — fine as the only badminton entry, ambiguous beside a second one.
+- `public/media/sport-badminton-podium.jpg` → renamed `sport-badminton-g4-podium.jpg`. `sport.json` is its only referrer and moved with it.
+- `sport.json` → both badminton captions now carry the grade as well as the school year, so the two podium shots cannot be read as one event.
+
+### Notes
+- The two competitions really are named differently: the 2025-2026 banner reads "GIẢI VÔ ĐỊCH CẦU LÔNG", the 2026-2027 one just "GIẢI CẦU LÔNG". Each title follows its own banner rather than being normalised to one wording.
+- The Grade 5 podium photo shows the other medallists and two teachers. That matches what the Grade 4 podium photo on the site already shows, so it was published on the same footing — see D11 on what does *not* go in the public repo.
+
+**Commit**: _pending_
+
+---
+
 ## [0.13.5] — 2026-12-18 — Grade 4 Computing rounded to the Vietnamese scale — v0.13.5
 
 Vietnamese primary report cards state subject marks as whole numbers on a /10 scale.
