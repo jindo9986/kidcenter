@@ -211,9 +211,12 @@ and the derivation is printed under the chart.
   mean on the /10 scale, as a percentage, straight from `academic.json`. No rounding:
   Maths is 97.5, not 98.
 - **Award axes** (Art, Sports) — no marks exist, so they are scored from
-  `achievements.json`: each award counts `level × placing`, where level is school 1 ·
-  national 2 · international 3, and placing is 1st 1.0 · 2nd 0.7 · 3rd 0.5 ·
-  honourable mention 0.3. The total maps to `min(100, 70 + 4 × points)`.
+  `achievements.json` by **how high he places, not how many awards he has**:
+  `70 + 30 × mean(placing) × bestLevel`, where placing is 1st 1.0 · 2nd 0.7 · 3rd 0.5
+  and bestLevel is school 0.9 · national 0.95 · international 1.0. Art counts the two
+  painting contests (both won: mean 1.0 → **97**); Sports counts six results across
+  running, badminton and swimming (mean 0.767 → **90.7**). The Podcast Xanh top-15 is
+  not on the Art axis — it is spoken media, not visual art.
 - The "Đọc hiểu / Reading" axis is retired in favour of **"Tiếng Anh ESL"**, because
   the number behind it is an overall ESL mark, not a measure of reading.
 
@@ -223,8 +226,14 @@ tables on the same page. The weights for the award axes are a stated convention,
 measurement — so they are printed rather than hidden, and the note says which axes are
 marks and which are convention.
 
-**Trade-off**: Art falls 90 → 79.2 even as the gallery grows to 25 pieces, because
-artwork is not an award; Sports rises 82 → 88.4 on six results across three
-disciplines. The shape now tracks the awards table rather than impressions of it.
+**Rejected — summing awards**: the first attempt scored `70 + 4 × Σ(level × placing)`.
+Summing rewards *volume*: Sports' six results (two firsts, three seconds, a third)
+beat Art's two, even though Art converted **every** contest entered into a first
+place. It put Art at 79.2 and Sports at 88.4, which inverts the real picture. Taking
+the **mean** placing instead measures how high he finishes, which is what the axis is
+asking. Art is now the strongest non-academic axis, behind only Science and Maths.
+
+**Known limit**: `achievements.json` records wins, not entries, so a true hit rate is
+not computable from the repo. Mean placing is the closest available proxy.
 
 **Date**: 2026-12-25 · **Version**: v0.13.8

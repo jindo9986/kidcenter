@@ -3,6 +3,6 @@
   { "axis": { "vi": "Toán học", "en": "Maths" }, "value": 97.5 },
   { "axis": { "vi": "Tiếng Anh ESL", "en": "English ESL" }, "value": 95 },
   { "axis": { "vi": "Tin học", "en": "Computing" }, "value": 90 },
-  { "axis": { "vi": "Nghệ thuật", "en": "Art" }, "value": 79.2 },
-  { "axis": { "vi": "Thể thao", "en": "Sports" }, "value": 88.4 }
+  { "axis": { "vi": "Nghệ thuật", "en": "Art" }, "value": 97 },
+  { "axis": { "vi": "Thể thao", "en": "Sports" }, "value": 90.7 }
 ]

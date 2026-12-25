@@ -217,8 +217,8 @@ export default function Home() {
             <p className="mt-3 border-t border-black/5 pt-3 text-xs leading-relaxed text-ink/55">
               <Localized
                 value={{
-                  vi: "Bốn trục học thuật là điểm trung bình Cambridge bốn năm (Lớp 1–4) trên thang 10, quy ra phần trăm — xem mục Kết quả học tập. Nghệ thuật và Thể thao không có điểm số, nên tính từ bảng thành tích: mỗi giải được chấm theo cấp (trường 1 · quốc gia 2 · quốc tế 3) nhân hệ số giải (Nhất 1,0 · Nhì 0,7 · Ba 0,5 · Khuyến khích 0,3), rồi quy về thang 70–100.",
-                  en: "The four academic axes are the four-year Cambridge average (Grades 1–4) on the /10 scale, expressed as a percentage — see the Academic Record. Art and Sports carry no marks, so they are scored from the awards table: each award counts its level (school 1 · national 2 · international 3) times its placing (1st 1.0 · 2nd 0.7 · 3rd 0.5 · honourable mention 0.3), mapped onto a 70–100 scale.",
+                  vi: "Bốn trục học thuật là điểm trung bình Cambridge bốn năm (Lớp 1–4) trên thang 10, quy ra phần trăm — xem mục Kết quả học tập. Nghệ thuật và Thể thao không có điểm số, nên tính từ bảng thành tích theo thứ hạng đạt được, không theo số giải: lấy hạng trung bình (Nhất 1,0 · Nhì 0,7 · Ba 0,5) nhân hệ số cấp cao nhất từng đạt (trường 0,9 · quốc gia 0,95 · quốc tế 1,0), rồi quy về thang 70–100. Nghệ thuật đạt 97 vì cả hai cuộc thi vẽ đều giành giải Nhất.",
+                  en: "The four academic axes are the four-year Cambridge average (Grades 1–4) on the /10 scale, expressed as a percentage — see the Academic Record. Art and Sports carry no marks, so they are scored from the awards table by how high he places, not by how many awards he has: the mean placing (1st 1.0 · 2nd 0.7 · 3rd 0.5) times the highest level reached (school 0.9 · national 0.95 · international 1.0), mapped onto a 70–100 scale. Art reaches 97 because both painting contests were won outright.",
                 }}
               />
             </p>

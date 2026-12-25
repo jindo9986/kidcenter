@@ -19,12 +19,14 @@ derivation is printed under the chart. See CONTEXT D14.
 ### Changed
 - `skills-radar.json` → the four academic axes are the Grade 1–4 Cambridge mean from `academic.json`, unrounded: **Science 100** (10·10·10·10), **Maths 97.5** (was 95), **English ESL 95**, **Computing 90** (was 88).
 - `skills-radar.json` → the axis **"Đọc hiểu / Reading" is retired for "Tiếng Anh ESL / English ESL"**. It sat at 92 with no source: the NGRT on the same page reports PR 50 against UK native-speaker norms, and the Vietnamese marks give 97.5 — neither is 92. The number behind it is an overall ESL mark, so the label now says so.
-- `skills-radar.json` → **Art 90 → 79.2** and **Sports 82 → 88.4**, scored from `achievements.json` as `min(100, 70 + 4 × Σ(level × placing))` — level: school 1 · national 2 · international 3; placing: 1st 1.0 · 2nd 0.7 · 3rd 0.5 · honourable mention 0.3. Art has 2.3 points (two painting firsts + the Podcast Xanh top-15), Sports 4.6 (six results across running, badminton and swimming).
+- `skills-radar.json` → **Art 90 → 97** and **Sports 82 → 90.7**, scored from `achievements.json` by **how high he places, not how many awards he has**: `70 + 30 × mean(placing) × bestLevel` — placing 1st 1.0 · 2nd 0.7 · 3rd 0.5; bestLevel school 0.9 · national 0.95 · international 1.0. Art: two painting contests, both won, mean 1.0. Sports: six results across running, badminton and swimming, mean 0.767.
 - `profile/page.tsx` → a bilingual note under the chart states both derivations, and which axes are marks and which are a stated convention.
 
 ### Notes
-- Art falls even as the gallery grows to 25 pieces — artwork is not an award, and the axis is now an award axis. Flagging it rather than quietly compensating.
-- No value is rounded. The chart labels axes, not numbers, so 97.5 costs nothing in legibility and keeps the figure checkable against the table.
+- A first pass summed awards instead — `70 + 4 × Σ(level × placing)` — and put Art at 79.2 behind Sports at 88.4. Summing rewards volume: six sport results outweighed two painting contests even though Art converted **every** entry into a first place. Taking the mean placing measures how high he finishes, which is what the axis asks. Art is now the strongest non-academic axis.
+- The Podcast Xanh top-15 is not counted on the Art axis — it is spoken media, not visual art, and it was the only non-first on that axis.
+- `achievements.json` records wins, not entries, so a true hit rate is not computable from the repo. Mean placing is the closest available proxy.
+- No value is rounded. The chart labels axes, not numbers, so 97.5 and 90.7 cost nothing in legibility and keep the figures checkable against the tables.
 - Every value was recomputed from `academic.json` and `achievements.json` by script and matched against the committed JSON before this landed.
 
 ---
