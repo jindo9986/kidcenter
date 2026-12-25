@@ -10,6 +10,25 @@ window. Reverse-chronological.
 
 ---
 
+## [0.13.7] — 2026-12-25 — Six new drawings, and watercolour arrives in the gallery — v0.13.7
+
+Six recent pieces from Tin. Three are watercolours — the first on the site; until now the
+gallery was ink pen, pencil and coloured pencil only.
+
+### Added
+- `public/media/art-blueberry-cheesecake.jpg`, `art-persimmons-bird.jpg`, `art-leaf-study.jpg` — watercolours, filed under **Tĩnh vật / Still life** (7 items, was 4).
+- `public/media/sketch-seagulls-surf.jpg`, `sketch-lighthouse.jpg` — ink pen seascapes under **Phong cảnh / Landscape** (6, was 4).
+- `public/media/sketch-alley-perspective.jpg` — an alley built on one-point perspective, under **Kiến trúc & phố / Architecture & street** (6, was 5). The construction lines and vanishing point are still on the sheet.
+- `gallery.json` → the six entries, each captioned in both languages with its medium, newest first within its group. The gallery now holds 25 pieces.
+
+### Notes
+- No `watercolour` group was added. `Gallery` groups by **subject**, not medium (see the component docstring), and the medium already rides in the caption the way "bút kim" and "chì" do. A medium group would have cut across the existing axis.
+- All six were photographed at 5712×4284 and resized to the 1100px long edge, landing at 168–340 KB — inside the 224–334 KB the existing artwork occupies. `sips` normalised the camera rotation on the way through: the lighthouse sheet was shot sideways and comes out upright. Each output was re-opened and checked.
+
+**Commit**: _pending_
+
+---
+
 ## [0.13.6] — 2026-12-25 — Two new awards: TIMO national bronze and a Grade 5 badminton silver — v0.13.6
 
 Hữu won two more awards this school year. Adding the second badminton silver forced the
