@@ -196,3 +196,35 @@ spec describes data *shape* only.
 leaks — so the boundary is git, not deployment. See LESSONS §1.
 
 **Date**: 2026-06-23 · **Version**: v0.4.0
+
+### D14. Every Skills Map axis is derived from data on the page
+
+**Context**: The six radar values were set editorially in v0.2.0 and never revisited.
+By v0.13.7 they contradicted the page around them: "Đọc hiểu" sat at 92 with nothing
+behind it, Maths read 95 where the Cambridge marks give 97.5, Computing read 88 where
+they give 90.
+
+**Decision**: Every axis is computed from content already published on `/profile`,
+and the derivation is printed under the chart.
+
+- **Academic axes** (Science, Maths, English ESL, Computing) — the Grade 1–4 Cambridge
+  mean on the /10 scale, as a percentage, straight from `academic.json`. No rounding:
+  Maths is 97.5, not 98.
+- **Award axes** (Art, Sports) — no marks exist, so they are scored from
+  `achievements.json`: each award counts `level × placing`, where level is school 1 ·
+  national 2 · international 3, and placing is 1st 1.0 · 2nd 0.7 · 3rd 0.5 ·
+  honourable mention 0.3. The total maps to `min(100, 70 + 4 × points)`.
+- The "Đọc hiểu / Reading" axis is retired in favour of **"Tiếng Anh ESL"**, because
+  the number behind it is an overall ESL mark, not a measure of reading.
+
+**Rationale**: D10 stopped the chart distorting its *scale*; this stops it asserting
+*values* no one can check. A reader who doubts a spoke can now recompute it from the
+tables on the same page. The weights for the award axes are a stated convention, not a
+measurement — so they are printed rather than hidden, and the note says which axes are
+marks and which are convention.
+
+**Trade-off**: Art falls 90 → 79.2 even as the gallery grows to 25 pieces, because
+artwork is not an award; Sports rises 82 → 88.4 on six results across three
+disciplines. The shape now tracks the awards table rather than impressions of it.
+
+**Date**: 2026-12-25 · **Version**: v0.13.8

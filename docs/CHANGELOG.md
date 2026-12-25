@@ -10,6 +10,25 @@ window. Reverse-chronological.
 
 ---
 
+## [0.13.8] — 2026-12-25 — Every Skills Map axis now comes from data on the page — v0.13.8
+
+The radar's six values were set editorially in v0.2.0 and never revisited. They had
+drifted out of step with the page around them. Each axis is now derived, and the
+derivation is printed under the chart. See CONTEXT D14.
+
+### Changed
+- `skills-radar.json` → the four academic axes are the Grade 1–4 Cambridge mean from `academic.json`, unrounded: **Science 100** (10·10·10·10), **Maths 97.5** (was 95), **English ESL 95**, **Computing 90** (was 88).
+- `skills-radar.json` → the axis **"Đọc hiểu / Reading" is retired for "Tiếng Anh ESL / English ESL"**. It sat at 92 with no source: the NGRT on the same page reports PR 50 against UK native-speaker norms, and the Vietnamese marks give 97.5 — neither is 92. The number behind it is an overall ESL mark, so the label now says so.
+- `skills-radar.json` → **Art 90 → 79.2** and **Sports 82 → 88.4**, scored from `achievements.json` as `min(100, 70 + 4 × Σ(level × placing))` — level: school 1 · national 2 · international 3; placing: 1st 1.0 · 2nd 0.7 · 3rd 0.5 · honourable mention 0.3. Art has 2.3 points (two painting firsts + the Podcast Xanh top-15), Sports 4.6 (six results across running, badminton and swimming).
+- `profile/page.tsx` → a bilingual note under the chart states both derivations, and which axes are marks and which are a stated convention.
+
+### Notes
+- Art falls even as the gallery grows to 25 pieces — artwork is not an award, and the axis is now an award axis. Flagging it rather than quietly compensating.
+- No value is rounded. The chart labels axes, not numbers, so 97.5 costs nothing in legibility and keeps the figure checkable against the table.
+- Every value was recomputed from `academic.json` and `achievements.json` by script and matched against the committed JSON before this landed.
+
+---
+
 ## [0.13.7] — 2026-12-25 — Six new drawings, and watercolour arrives in the gallery — v0.13.7
 
 Six recent pieces from Tin. Three are watercolours — the first on the site; until now the

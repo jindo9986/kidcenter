@@ -1,8 +1,8 @@
 [
   { "axis": { "vi": "Khoa học", "en": "Science" }, "value": 100 },
-  { "axis": { "vi": "Toán học", "en": "Maths" }, "value": 95 },
-  { "axis": { "vi": "Đọc hiểu", "en": "Reading" }, "value": 92 },
-  { "axis": { "vi": "Tin học", "en": "Computing" }, "value": 88 },
-  { "axis": { "vi": "Nghệ thuật", "en": "Art" }, "value": 90 },
-  { "axis": { "vi": "Thể thao", "en": "Sports" }, "value": 82 }
+  { "axis": { "vi": "Toán học", "en": "Maths" }, "value": 97.5 },
+  { "axis": { "vi": "Tiếng Anh ESL", "en": "English ESL" }, "value": 95 },
+  { "axis": { "vi": "Tin học", "en": "Computing" }, "value": 90 },
+  { "axis": { "vi": "Nghệ thuật", "en": "Art" }, "value": 79.2 },
+  { "axis": { "vi": "Thể thao", "en": "Sports" }, "value": 88.4 }
 ]
